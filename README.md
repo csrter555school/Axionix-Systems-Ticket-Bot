@@ -8,6 +8,7 @@
 
 
 ## Essential Links
+**It is important to note this bot will not come out and the code will not be released till the official panel is released/paid for.**
 - [Bot Invitation](Coming Soon)
 - [Support Server](Coming Soon)
 - [Official Website](Coming, sometime)
